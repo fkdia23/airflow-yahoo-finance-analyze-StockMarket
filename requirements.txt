@@ -1,0 +1,12 @@
+# Astro Runtime includes the following pre-installed providers packages: https://www.astronomer.io/docs/astro/runtime-image-architecture#provider-packages
+apache-airflow-providers-http
+apache-airflow-providers-amazon
+minio
+apache-airflow-providers-docker
+apache-airflow-providers-postgres
+
+astro-sdk-python
+boto3
+pandas
+psycopg2-binary
+sqlalchemy
